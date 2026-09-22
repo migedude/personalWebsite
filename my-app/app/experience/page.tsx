@@ -67,6 +67,19 @@ export default function Experience() {
         </div>
       
         <h2 className="text-3xl text-black mb-8 mt-16 border-b-2 border-gray-200 pb-2"><strong>Research</strong></h2>
+
+        <div className="mb-12">
+          <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-2 text-black">
+            <div className="max-w-full md:max-w-[75%]">
+              <h3 className="text-2xl font-bold">Undergraduate Researcher</h3>
+              <p className="text-xl italic text-gray-800">ECOLE Lab, San Francisco State University</p>
+            </div>
+            <p className="text-xl font-medium text-gray-800 mt-2 md:mt-0 md:text-right whitespace-nowrap">Aug 2026 – Present</p>
+          </div>
+          <ul className="list-disc ml-8 text-xl space-y-2 text-black mt-4">
+            <li>Applying NLP and machine learning to reveal how LLMs and expert educators simplify text differently for young readers.</li>
+          </ul>
+        </div>
         
         <div className="mb-12">
           <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-2 text-black">
