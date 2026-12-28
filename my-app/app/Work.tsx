@@ -63,6 +63,9 @@ export default function Work({ children }: { children: React.ReactNode }) {
             </details>
             {item.symposium && (
               <div className="paper">
+                <a href={item.poster} target="_blank" rel="noopener">
+                  View research poster (PDF)
+                </a>
                 <a href={item.symposium} target="_blank" rel="noopener">
                   Fall 2025 Data Discovery Symposium
                 </a>

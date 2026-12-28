@@ -50,6 +50,7 @@ export const experiences = [
     details:
       "At Berkeley’s Computational Approaches to Human Learning Lab, I built a reproducible pipeline to redact personal information, clean email threads and label question–answer pairs. The chatbot retrieves similar questions and uses those examples to generate answers. I built a chat interface so the team could evaluate responses before integration.",
     logo: "bse.png",
+    poster: "/coursewise.pdf",
     symposium: "https://datadisco.cdss.berkeley.edu/f25symposium/",
   },
   {
