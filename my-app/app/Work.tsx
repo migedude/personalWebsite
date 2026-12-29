@@ -2,6 +2,20 @@
 import Image from "next/image";
 import { useSyncExternalStore } from "react";
 import { experiences } from "./experience";
+function linkCodebase(text: string) {
+  const name = "Codebase";
+  const start = text.indexOf(name);
+  if (start === -1) return text;
+
+  return (
+    <>
+      {text.slice(0, start)}
+      <a href="https://codebase.studentorg.berkeley.edu/">{name}</a>
+      {text.slice(start + name.length)}
+    </>
+  );
+}
+
 const filters = [
   ["#work", "All"],
   ["#research", "Research"],
@@ -54,12 +68,12 @@ export default function Work({ children }: { children: React.ReactNode }) {
                   />
                 </span>
                 <div>
-                  <small>{item.organization}</small>
+                  <small>{linkCodebase(item.organization)}</small>
                   <h3>{item.title}</h3>
-                  <p>{item.summary}</p>
+                  <p>{linkCodebase(item.summary)}</p>
                 </div>
               </summary>
-              <p>{item.details}</p>
+              <p>{linkCodebase(item.details)}</p>
             </details>
             {item.symposium && (
               <div className="paper">
